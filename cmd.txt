@@ -4,3 +4,13 @@ python -m pip --version
 pip install selenium
 
 python tests/test_login.py
+python tests/test_cart.py
+
+pip install -U pytest
+pytest --version
+
+pytest -v tests/test_simulation_pytest.py
+pytest -m simulation
+pytest -v
+pytest -v -m login
+pytest tests/test_simulation_pytest.py -m simulation

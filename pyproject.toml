@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+markers = [
+    "login: testes relacionados ao fluxo de login",
+]
